@@ -6,7 +6,6 @@ function App() {
   const [text, setText] = useState('')
   const [column, setColumn] = useState(0)
 
-  // první řádek je hlavička, zbytek jsou data
   const rows = parseCsv(text)
   let header: string[] = []
   let dataRows: string[][] = []
@@ -15,7 +14,6 @@ function App() {
     dataRows = rows.slice(1)
   }
 
-  // hodnoty z vybraného sloupce
   const values: string[] = []
   for (const row of dataRows) {
     if (column < row.length) {
@@ -30,7 +28,6 @@ function App() {
     total += count
   }
 
-  // podíly 0–1 pro číslice 1–9
   const observed: number[] = []
   for (const count of counts) {
     if (total > 0) {

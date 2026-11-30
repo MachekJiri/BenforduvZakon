@@ -1,4 +1,3 @@
-# Po pushi do main sestaví aplikaci a nasadí ji na GitHub Pages
 name: Deploy na GitHub Pages
 
 on:

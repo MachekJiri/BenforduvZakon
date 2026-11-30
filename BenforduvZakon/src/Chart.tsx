@@ -1,12 +1,11 @@
 import { BENFORD } from './benford'
 
 type Props = {
-  observed: number[] // podíly 0–1 pro číslice 1–9
+  observed: number[]
 }
 
-const MAX_HEIGHT = 250 // výška nejvyššího sloupce v px
+const MAX_HEIGHT = 250
 
-// Pro každou číslici dva divy vedle sebe: Benfordův zákon a vložená data
 export default function Chart({ observed }: Props) {
   const max = Math.max(...observed, ...BENFORD)
 
